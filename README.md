@@ -24,7 +24,7 @@
 
 # Клонирование репозитория:
 
-### git clone [https://github.com/edraider8/case_3_synergia](https://github.com/zemik1/case_3_synergia/tree/main)
+### git clone https://github.com/zemik1/case_3_synergia
 
 ### cd case-3-main
 
